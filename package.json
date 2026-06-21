@@ -1,0 +1,9 @@
+{
+  "name": "eventora",
+  "version": "1.0.0",
+  "description": "Event booking application",
+  "scripts": {
+    "dev": "cd server && npm run dev",
+    "start": "cd server && npm start"
+  }
+}

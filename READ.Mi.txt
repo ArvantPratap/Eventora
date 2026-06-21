@@ -1,0 +1,20 @@
+MERN Project with MongoDB Atlas Database -
+
+To Run this Project -
+
+1. cd server -> npm run dev         // Start Backend Server
+
+2. cd client -> npm run dev         // Start Frontend
+
+A link will be appear Open this Link
+
+
+Admin username/email and Password To login -
+
+admin@eventora.com             password123  
+
+
+User's email and Password to Login -
+
+arvant001@gmail.com            arvant123
+arvant100@gmail.com            arvant123
